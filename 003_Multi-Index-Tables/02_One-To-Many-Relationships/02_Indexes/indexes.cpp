@@ -38,6 +38,7 @@ void indexes::add(const name account, string itemName) {
  * @author Mitch Pierias <github.com/MitchPierias>
  */
 void indexes::get(const name account) {
+	// Fetch items and display
 	item_table items(_self, _self);
 	auto playerItems = items.get_index<N(byowner)>();
 	auto iter = playerItems.lower_bound(account);
